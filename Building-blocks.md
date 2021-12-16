@@ -1,14 +1,14 @@
-### Cobblestone basis
+### Basis
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/cobblestone_basis.png)
 
-### Cobblestone capital
+### Capital
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/cobblestone_capital.png)
 
-### Cobblestone column
+### Column
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/cobblestone_column.png)
 
-### Cobblestone hole
+### Hole
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/cobblestone_hole.png)
 
-### Cobblestone recess
+### Recess
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/cobblestone_recess.png)
