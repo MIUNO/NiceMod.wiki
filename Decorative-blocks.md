@@ -7,13 +7,10 @@
 ### Mortirer
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/mortirer.png)
 
-### Crate A
+### Crates
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/crate1.png)
-
-### Crate B
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/crate1_a.png)
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/crate2.png)
-
-### Crate C
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/crate3.png)
 
 ### Weathercock
