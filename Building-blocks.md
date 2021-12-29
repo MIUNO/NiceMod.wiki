@@ -16,7 +16,7 @@
 ### Recess A
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/cobblestone_recess_a.png)
 
-### Slab slab hole
+### Slab hole
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/cobblestone_slabhole.png)
 
 ### Slab recess
