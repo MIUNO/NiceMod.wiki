@@ -1,10 +1,8 @@
 ### Bridge
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/bridge.png)
 
-### Cannon
+### Cannons
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/cannon.png)
-
-### Mortirer
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/mortirer.png)
 
 ### Crates
@@ -13,5 +11,27 @@
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/crate2.png)
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/crate3.png)
 
+### Supports
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/oak_support.png)
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/big_oak_support.png)
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/small_oak_support.png)
+
+### Crossbars
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/crossbar.png)
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/crossbar_a.png)
+
+### Wall lanterns
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/wall_lantern.png)
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/wall_lantern_a.png)
+
+### Post
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/post.png)
+
+### Window
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/window.png)
+
 ### Weathercock
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/weathercock.png)
+
+### Gate
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/cobblestone_gate.png)
