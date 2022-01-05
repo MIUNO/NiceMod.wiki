@@ -15,10 +15,14 @@
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/oak_support.png)
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/big_oak_support.png)
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/small_oak_support.png)
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/oak_wall_support.png)
 
 ### Crossbars
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/crossbar.png)
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/crossbar_a.png)
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/oak_crossbar_b.png)
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/oak_crossbar_support.png)
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/oak_crossbar_platform.png)
 
 ### Wall lanterns
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/wall_lantern.png)
@@ -26,6 +30,9 @@
 
 ### Post
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/post.png)
+
+### Platform
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/oak_platform.png)
 
 ### Window
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/window.png)
