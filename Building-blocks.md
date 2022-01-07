@@ -24,3 +24,12 @@
 
 ### Slab recess A
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/cobblestone_slabrecess_a.png)
+
+### Deepening
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/cobblestone_deepening.png)
+
+### Loophole
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/cobblestone_loophole.png)
+
+### Slab loophole
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/cobblestone_slabloophole.png)
