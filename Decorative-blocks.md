@@ -1,3 +1,6 @@
+### Armor stand
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/oak_iron_armor_stand.png)
+
 ### Bridge
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/bridge.png)
 
@@ -42,3 +45,5 @@
 
 ### Gate
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/cobblestone_gate.png)
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/oak_gate.png)
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/oak_gate_peaks.png)
