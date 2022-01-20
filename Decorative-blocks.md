@@ -1,6 +1,15 @@
 ### Armor stand
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/oak_iron_armor_stand.png)
 
+### Flowerbed
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/flowerbed_rose_bush.png)
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/flowerbed_peony.png)
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/flowerbed_lilac.png)
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/flowerbed_blue_orchid.png)
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/flowerbed_red_tulip.png)
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/flowerbed_dandelion.png)
+![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/flowerbed_oxeye_daisy.png)
+
 ### Bridge
 ![](https://github.com/MIUNO/NiceMod/blob/main/githubWiki/bridge.png)
 
